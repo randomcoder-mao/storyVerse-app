@@ -1,0 +1,8 @@
+{
+  "name": "StoryVerse",
+  "description": "An immersive AI-powered platform for book creation and AR/VR interactive book clubs. Write, illustrate, and narrate your stories with AI, then join virtual libraries to discuss them.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
